@@ -120,7 +120,7 @@ public class InMemoryCassandraServer {
 
         try {
             // Extract column definitions between parentheses
-            Pattern columnPattern = Pattern.compile("\\((.*?)\\)", Pattern.DOTALL);
+            Pattern columnPattern = Pattern.compile("\\((.*?\\))", Pattern.DOTALL);
             Matcher columnMatcher = columnPattern.matcher(cql);
 
             if (columnMatcher.find()) {
